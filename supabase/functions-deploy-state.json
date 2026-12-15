@@ -1,0 +1,17 @@
+{
+  "projectId": "73690105",
+  "functions": {
+    "ai-comment": {
+      "hasChanged": false,
+      "hash": "ec3a505655743c6fcedfb4fc1d8fb4821d8bc00d4bf01593a120348e4de0fb1f"
+    },
+    "stripe-checkout": {
+      "hasChanged": false,
+      "hash": "3c50be55291f57b2658bde1df25523cd84ab4afffef1421ebf3fed44564a4556"
+    },
+    "stripe-webhook": {
+      "hasChanged": false,
+      "hash": "b9f753869a5ec355d052518120b2db034d68b603979c41ee61a269402a736509"
+    }
+  }
+}
